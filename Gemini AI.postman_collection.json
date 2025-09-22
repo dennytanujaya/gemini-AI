@@ -1,0 +1,42 @@
+{
+	"info": {
+		"_postman_id": "f2cbd43f-2204-4e21-abb8-994d9aafc24f",
+		"name": "Gemini AI",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "6411928"
+	},
+	"item": [
+		{
+			"name": "generate-text",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "generate-from-image",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "generate-from-document",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "generate-from-audio",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
